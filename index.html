@@ -1,284 +1,489 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sara Walid | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sara Walid's portfolio featuring projects, technical skills, education, and certificates.">
+  <title>Sara Walid | Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-    scroll-behavior: smooth;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-body {
-    background: #f8f8f6;
-    color: #263448;
-    line-height: 1.7;
-}
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f6;
+      color: #263448;
+      line-height: 1.7;
+    }
 
-header {
-    background: #172b42;
-    color: white;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-header h1 {
-    font-size: 25px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 10px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #a9c9e8;
-}
-
-.hero {
-    padding: 100px 10%;
-    text-align: center;
-    background: white;
-}
-
-.hero h2 {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-.hero span {
-    color: #527da7;
-}
-
-.hero p {
-    max-width: 650px;
-    margin: 10px auto;
-    color: #687487;
-}
-
-.hero a {
-    display: inline-block;
-    margin-top: 25px;
-    background: #24476b;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 6px;
-    text-decoration: none;
-}
-
-section {
-    padding: 65px 10%;
-}
-
-.section-title {
-    font-size: 29px;
-    margin-bottom: 25px;
-    color: #24476b;
-}
-
-.card {
-    background: white;
-    padding: 25px;
-    margin-bottom: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #00000008;
-}
-
-.card h3 {
-    margin-bottom: 10px;
-    color: #24476b;
-}
-
-.card p {
-    color: #687487;
-}
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.skill {
-    background: #e7eef5;
-    color: #24476b;
-    padding: 10px 18px;
-    border-radius: 20px;
-}
-
-.project {
-    border-left: 4px solid #527da7;
-}
-
-.contact a {
-    color: #527da7;
-    text-decoration: none;
-}
-
-footer {
-    background: #172b42;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-@media(max-width: 600px) {
     header {
-        flex-direction: column;
-        gap: 15px;
+      background: #172b42;
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    header h1 {
+      font-size: 25px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 5px;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #a9c9e8;
+    }
+
+    .hero {
+      padding: 85px 10%;
+      text-align: center;
+      background: white;
     }
 
     .hero h2 {
-        font-size: 32px;
+      font-size: clamp(30px, 5vw, 44px);
+      margin-bottom: 15px;
     }
-}
-</style>
+
+    .hero span {
+      color: #527da7;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 10px auto;
+      color: #687487;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      background: #24476b;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .section-title {
+      font-size: 29px;
+      margin-bottom: 25px;
+      color: #24476b;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px #00000008;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #24476b;
+    }
+
+    .card p {
+      color: #687487;
+      margin-top: 7px;
+    }
+
+    .about-layout {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .profile-image {
+      width: 170px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #e7eef5;
+      flex-shrink: 0;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #e7eef5;
+      color: #24476b;
+      padding: 10px 18px;
+      border-radius: 20px;
+    }
+
+    .project {
+      border-left: 4px solid #527da7;
+    }
+
+    .project-image {
+      display: block;
+      width: 100%;
+      max-width: 560px;
+      max-height: 360px;
+      object-fit: contain;
+      object-position: left center;
+      margin-top: 18px;
+      border-radius: 10px;
+      background: #f3f5f7;
+    }
+
+    .certificate-image {
+      display: block;
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+      margin-top: 16px;
+      border-radius: 10px;
+      border: 1px solid #e5e9ef;
+    }
+
+    .contact a {
+      color: #527da7;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #172b42;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      section {
+        padding: 45px 6%;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+
+      .about-layout {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-image {
+        width: 145px;
+        height: 145px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <h1>Sara Walid</h1>
-    <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#certificates">Certificates</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+  <!-- HEADER -->
 
-<div class="hero">
-    <h2>Hello, I'm <span>Sara Walid</span></h2>
-    <p>First-Year Computer and Information Student</p>
-    <p>
+  <header>
+    <h1>Sara Walid</h1>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+
+    <div class="hero">
+      <h2>Hello, I'm <span>Sara Walid</span></h2>
+
+      <p>First-Year Computer and Information Student</p>
+
+      <p>
         Passionate about programming, technology,
         innovation and building practical projects.
-    </p>
-    <a href="#projects">Explore My Projects</a>
-</div>
+      </p>
 
-<section id="about">
-    <h2 class="section-title">About Me</h2>
-    <div class="card">
-        <p>
-            I am a first-year student at Innovation University,
-            Faculty of Computers and Information.
-            I am interested in Computer Science, programming
-            and technology. I enjoy learning new skills and
-            applying my knowledge through practical projects.
-        </p>
+      <a class="button" href="#projects">
+        Explore My Projects
+      </a>
     </div>
-</section>
 
-<section id="education">
-    <h2 class="section-title">Education</h2>
-    <div class="card">
+    <!-- ABOUT ME -->
+
+    <section id="about">
+
+      <h2 class="section-title">About Me</h2>
+
+      <div class="card about-layout">
+
+        <img
+          class="profile-image"
+          src="profile.jpg.jpeg"
+          alt="Sara Walid profile photo"
+        >
+
+        <p>
+          I am a first-year student at Innovation University,
+          Faculty of Computers and Information.
+
+          I am interested in Computer Science, programming
+          and technology. I enjoy learning new skills and
+          applying my knowledge through practical projects.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+      <h2 class="section-title">Education</h2>
+
+      <div class="card">
+
         <h3>Innovation University</h3>
+
         <p>Faculty of Computers and Information</p>
+
         <p>First-Year Student | 2026</p>
+
         <p>10th of Ramadan City, Egypt</p>
-    </div>
-</section>
 
-<section id="skills">
-    <h2 class="section-title">Technical Skills</h2>
-    <div class="card skills">
+      </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="card skills">
+
         <span class="skill">C++ Programming</span>
+
         <span class="skill">Arduino</span>
+
         <span class="skill">Computer Hardware</span>
+
         <span class="skill">Basic Electronics</span>
+
         <span class="skill">Problem Solving</span>
+
         <span class="skill">Teamwork</span>
-    </div>
-</section>
 
-<section id="projects">
-    <h2 class="section-title">My Projects</h2>
+      </div>
 
-    <div class="card project">
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+      <h2 class="section-title">My Projects</h2>
+
+      <!-- PROJECT 1 -->
+
+      <div class="card project">
+
         <h3>01. Smart Posture Assistant</h3>
-        <p>
-            An Arduino-based wearable device designed to
-            detect incorrect sitting posture using a flex
-            sensor. When poor posture is detected, a buzzer
-            provides an alert to encourage better sitting habits.
-        </p>
-        <p><strong>Technologies:</strong> Arduino Uno, Flex Sensor,
-        Buzzer, LED, C++.</p>
-    </div>
 
-    <div class="card project">
-        <h3>02. Smart Shoes for Visually Impaired People</h3>
         <p>
-            An assistive technology project designed to help
-            visually impaired people detect nearby obstacles.
-            An ultrasonic sensor measures the distance to
-            obstacles, while a buzzer provides audio alerts.
-        </p>
-        <p><strong>Technologies:</strong> Arduino Nano,
-        Ultrasonic Sensor, Buzzer, C++.</p>
-    </div>
+          An Arduino-based wearable device designed to detect
+          incorrect sitting posture using a flex sensor.
 
-    <div class="card project">
+          When poor posture is detected, a buzzer provides
+          an alert to encourage better sitting habits.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong>
+          Arduino Uno, Flex Sensor, Buzzer, LED, C++.
+        </p>
+
+        <img
+          class="project-image"
+          src="posture.jpg.jpeg"
+          alt="Smart Posture Assistant project"
+        >
+
+      </div>
+
+      <!-- PROJECT 2 -->
+
+      <div class="card project">
+
+        <h3>
+          02. Smart Shoes for Visually Impaired People
+        </h3>
+
+        <p>
+          An assistive technology project designed to help
+          visually impaired people detect nearby obstacles.
+
+          An ultrasonic sensor measures the distance to
+          obstacles, while a buzzer provides audio alerts.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong>
+          Arduino Nano, Ultrasonic Sensor, Buzzer, C++.
+        </p>
+
+        <img
+          class="project-image"
+          src="shoes.jpg.jpeg"
+          alt="Smart Shoes project"
+        >
+
+      </div>
+
+      <!-- PROJECT 3 -->
+
+      <div class="card project">
+
         <h3>03. FITPASS - Smart Gym System</h3>
+
         <p>
-            A C++ programming project designed to manage
-            gym memberships and subscription plans.
-            It includes Basic, Standard and Premium packages,
-            with a special student discount.
-        </p>
-        <p><strong>Technologies:</strong> C++ Programming.</p>
-    </div>
-</section>
+          A C++ programming project designed to manage
+          gym memberships and subscription plans.
 
-<section id="certificates">
-    <h2 class="section-title">Certificates & Courses</h2>
-    <div class="card">
+          It includes Basic, Standard and Premium packages,
+          with a special student discount.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong>
+          C++ Programming.
+        </p>
+
+        <img
+          class="project-image"
+          src="fitpass=jpg.jpeg"
+          alt="FITPASS Smart Gym System project"
+        >
+
+      </div>
+
+    </section>
+
+    <!-- CERTIFICATES -->
+
+    <section id="certificates">
+
+      <h2 class="section-title">
+        Certificates &amp; Courses
+      </h2>
+
+      <div class="card">
+
         <h3>Computer Hardware Basics</h3>
+
         <p>Cisco Networking Academy</p>
-    </div>
-</section>
 
-<section id="contact" class="contact">
-    <h2 class="section-title">Contact Me</h2>
-    <div class="card">
-        <p>Email: <a href="mailto:YOUR-NEW-EMAIL">YOUR-NEW-EMAIL</a></p>
-        <p>LinkedIn:
-            <a href="https://linkedin.com/in/sara-nasef-620715454"
-            target="_blank">Visit My LinkedIn</a>
-        </p>
-        <p>GitHub:
-            <a href="https://github.com/"
-            target="_blank">Visit GitHub</a>
-        </p>
-    </div>
-</section>
+        <img
+          class="certificate-image"
+          src="certificate.jpg.jpeg"
+          alt="Computer Hardware Basics certificate"
+        >
 
-<footer>
-    <p>© 2026 Sara Walid. All Rights Reserved.</p>
-</footer>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="contact">
+
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="card">
+
+        <p>
+          Email:
+          <a href="mailto:Sarawalidnasef@gmail.com">
+            Sarawalidnasef@gmail.com
+          </a>
+        </p>
+
+        <p>
+          LinkedIn:
+
+          <a
+            href="https://linkedin.com/in/sara-nasef-620715454"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit My LinkedIn
+          </a>
+        </p>
+
+        <p>
+          GitHub:
+
+          <a
+            href="https://github.com/sarawalidnasef-code"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit My GitHub
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      &copy; 2026 Sara Walid. All Rights Reserved.
+    </p>
+
+  </footer>
 
 </body>
 </html>
-<img src="images/photo1.jpg" alt="Project Image">
-<img src="images/photo2.jpg" alt="Project Image">
-<img src="images/photo3.jpg" alt="Project Image">
-<img src="images/photo4.jpg" alt="Project Image">
-<img src="images/photo5.jpg" alt="Project Image">
